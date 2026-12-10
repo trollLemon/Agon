@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/ardanlabs/kronk v1.33.3
-	github.com/charmbracelet/bubbles v1.0.0
+	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/bubbletea v1.3.10
 	github.com/charmbracelet/glamour v1.0.0
 	github.com/charmbracelet/x/exp/teatest v0.0.0-20260811151704-00c6608f106b
